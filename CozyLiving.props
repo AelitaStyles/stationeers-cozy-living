@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<PropertyGroup>
+		<ModID>stationeers-cozy-living</ModID>
+		<AssemblyName>CozyLiving</AssemblyName>
+		<Description>Decorative items, furniture, and collectables for lived-in stations in Stationeers.</Description>
+		<StationeersDirectory></StationeersDirectory>
+	</PropertyGroup>
+</Project>

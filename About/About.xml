@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ModMetadata
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+>
+	<ModID>stationeers-cozy-living</ModID>
+	<Name>Cozy Living</Name>
+	<Author>Snowy</Author>
+	<Version>1.0.0</Version>
+	<Description>[h1]Cozy Living[/h1]
+
+		Turns cold metal outposts into livable bases with warm lighting, wood, carpet, and tile interiors, storage counters, enclosed lifts, and contraband off-hours entertainment. Works in singleplayer and multiplayer.
+
+		[h2]Features[/h2]
+		[list]
+		[*][b]Warm Lighting &amp; Fixtures:[/b] Craft Lightbulb and Light Tube Packs in the Electronics Printer to swap lamps across six colour temperatures (from warm amber to crisp daylight), plus flush Slab ceiling lights and Pendant lights in Kit (Lights). Wall Light Battery switches on automatically during blackouts, and Flashing Lights support slower rotation and painted domes.
+		[*][b]Wood, Carpet &amp; Tile Interiors:[/b] Craft Wood Panels (Pine, Oak, and Dark Oak, which also clad tabletops and seat/bed frames), Kit (Flooring) for wood, paintable carpet, and paintable tile floors, and Kit (Decorative Walls) for wood slab and slatted walls in the Autolathe, plus corner joint caps in Kit (Flat Wall).
+		[*][b]Modular Counters, Doors &amp; Lifts:[/b] Kit (Counters) adds powered, unpowered, corner, compact, and wood counters with working cupboards. Kit (Door) gains a windowless Solid Door, and Kit (Elevator) adds enclosed two-door lift landings with a lit carriage.
+		[*][b]Smuggler &amp; Contraband Entertainment:[/b] Hail the Unregistered Vessel trader on a Communications Motherboard to trade comfort goods for contraband kits and a Contraband Firmware Disk that unlocks unlisted recipes on any Electronics Printer. Includes illuminated modular Dancefloor tiles, a mirrored Disco Ball, and three Console circuitboards:
+			[list]
+			[*][b]Jukebox:[/b] Plays local .ogg and .mp3 music from [i]My Games/Stationeers/CustomMusic/[/i] through linked Passive Speakers, synced in multiplayer.
+			[*][b]Radio:[/b] Tunes built-in internet radio stations and custom URLs through linked Passive Speakers (requires a Satellite Dish locked onto the Unlisted Orbital Relay).
+			[*][b]TV:[/b] Plays built-in live feeds, local [i]CustomTv/*.m3u[/i] playlists, and custom URLs with multi-speaker audio (requires a locked Satellite Dish).
+			[/list]
+		[/list]
+
+		[h2]Optional Mod Support[/h2]
+		[list]
+		[*][b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3856485820]Delightful Diegetics[/url]:[/b] Adds a diegetic control screen to the Solid Door and shows the firmware flashing screen on Electronics Printers.
+		[*][b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3867249933]Bureaucracy[/url]:[/b] Unlocks the Modified PC Motherboard with built-in Radio and TV apps on desktop Computers.
+		[*][b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3845464932]Sprayer MkII[/url]:[/b] Supports per-side and dual-can door painting, plus wood tabletops and seat/bed frames alongside painted cushions, bedding, and frames.
+		[*][b]Lighting &amp; Consoles:[/b] Works with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3755414853]Modular Consoles Reloaded[/url], SEGI Plus, FloodLightMod, Light Posts, and SpotlightsMod.
+		[/list]
+
+		[h2]Configuration[/h2]
+		Lighting defaults, custom media folders, and server/client streaming policies can be adjusted in StationeersLaunchPad's mod config menu. See the in-game Stationpedia guides for setup details.
+
+		[h2]Requirements[/h2]
+		Requires [url=https://github.com/StationeersLaunchPad/StationeersLaunchPad]StationeersLaunchPad[/url] (and BepInEx). Subscribing on Steam alone will not load this mod.
+
+		[h2]Third-Party Libraries[/h2]
+		Bundles minimal LGPL-2.1+ FFmpeg 7.1.1 libraries for TV playback; the licence and build script are included in the repository.
+
+		[h2]Bug Reports &amp; Contributions[/h2]
+		Source, bug reports, and pull requests live on [url=https://github.com/AelitaStyles/stationeers-cozy-living]GitHub[/url].
+
+		[b]AI Disclosure:[/b] Designed and tested by me with human-made assets; AI is only used for C# coding assistance and every line is reviewed. If it breaks, yell at me and I'll fix it.
+	</Description>
+	<ChangeLog>
+		[h3]Version 1.0.0:[/h3]
+		[list]
+		[*]Initial release
+		[/list]
+	</ChangeLog>
+	<WorkshopHandle>3867570259</WorkshopHandle>
+	<Tags>
+		<Tag>Mod</Tag>
+	</Tags>
+	<Dependencies />
+	<LoadBefore />
+	<LoadAfter />
+</ModMetadata>

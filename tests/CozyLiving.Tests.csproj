@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  Copyright (c) 2026 Aelita Styles
+  SPDX-License-Identifier: MIT
+-->
+<Project Sdk="Microsoft.NET.Sdk">
+	<Import Project="../../stationeers-testkit/StationeersTestKit.props" />
+
+	<ItemGroup>
+		<Compile Include="../src/Core/BulbTemperature.cs" Link="Source/BulbTemperature.cs" />
+		<Compile Include="../src/Core/LightFixtureKind.cs" Link="Source/LightFixtureKind.cs" />
+		<Compile Include="../src/Core/BatteryBackupLogic.cs" Link="Source/BatteryBackupLogic.cs" />
+		<Compile Include="../src/Core/WoodFinish.cs" Link="Source/WoodFinish.cs" />
+		<Compile Include="../src/Core/WoodFloorUvMath.cs" Link="Source/WoodFloorUvMath.cs" />
+		<Compile Include="../src/Core/DiscoBallMeshBuilder.cs" Link="Source/DiscoBallMeshBuilder.cs" />
+		<Compile Include="../src/Core/DiscoBallCookieBuilder.cs" Link="Source/DiscoBallCookieBuilder.cs" />
+		<Compile Include="../src/Jukebox/MusicUploadMode.cs" Link="Source/MusicUploadMode.cs" />
+		<Compile Include="../src/Jukebox/MusicFormatValidator.cs" Link="Source/MusicFormatValidator.cs" />
+		<Compile Include="../src/Jukebox/MusicTrackMetadata.cs" Link="Source/MusicTrackMetadata.cs" />
+		<Compile Include="../src/Jukebox/JukeboxState.cs" Link="Source/JukeboxState.cs" />
+		<Compile Include="../../stationeers-modkit/src/Storage/AtomicFileHelper.cs" Link="ModKit/AtomicFileHelper.cs" />
+		<Compile Include="../../stationeers-modkit/src/Storage/PayloadEncoding.cs" Link="ModKit/PayloadEncoding.cs" />
+		<Compile Include="../../stationeers-mediakit/src/Security/IpAddressHelper.cs" Link="MediaKit/IpAddressHelper.cs" />
+		<Compile Include="../../stationeers-mediakit/src/Security/PublicUrlValidator.cs" Link="MediaKit/PublicUrlValidator.cs" />
+		<Compile Include="../../stationeers-mediakit/src/Security/ClientAccessList.cs" Link="MediaKit/ClientAccessList.cs" />
+		<Compile Include="../../stationeers-mediakit/src/Audio/PcmRingBuffer.cs" Link="MediaKit/PcmRingBuffer.cs" />
+		<Compile Include="../src/Radio/RadioPresetCatalogue.cs" Link="Source/RadioPresetCatalogue.cs" />
+		<Compile Include="../src/Radio/RadioState.cs" Link="Source/RadioState.cs" />
+		<Compile Include="../src/Tv/TvPresetCatalogue.cs" Link="Source/TvPresetCatalogue.cs" />
+		<Compile Include="../src/Tv/TvState.cs" Link="Source/TvState.cs" />
+	</ItemGroup>
+</Project>
