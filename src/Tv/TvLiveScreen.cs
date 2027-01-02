@@ -1,6 +1,7 @@
 // Copyright (c) 2026 Aelita Styles
 // SPDX-License-Identifier: MIT
 
+using Stationeers.UiKit;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -61,7 +62,10 @@ internal sealed class TvLiveScreen {
 		GameObject stage = new("TvStage", typeof(RectTransform), typeof(LayoutElement));
 		RectTransform rt = stage.GetComponent<RectTransform>();
 		rt.SetParent(viewport, worldPositionStays: false);
+		UiPrimitives.StretchFull(rt);
 		LayoutElement le = stage.GetComponent<LayoutElement>();
+		le.minWidth = 0f;
+		le.minHeight = 0f;
 		le.flexibleWidth = 1f;
 		le.flexibleHeight = 1f;
 		return rt;

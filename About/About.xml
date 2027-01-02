@@ -6,7 +6,7 @@
 	<ModID>stationeers-cozy-living</ModID>
 	<Name>Cozy Living</Name>
 	<Author>Snowy</Author>
-	<Version>1.0.0</Version>
+	<Version>1.0.1</Version>
 	<Description>[h1]Cozy Living[/h1]
 
 		Turns cold metal outposts into livable bases with warm lighting, wood, carpet, and tile interiors, storage counters, enclosed lifts, and contraband off-hours entertainment. Works in singleplayer and multiplayer.
@@ -47,6 +47,11 @@
 		[b]AI Disclosure:[/b] Designed and tested by me with human-made assets; AI is only used for C# coding assistance and every line is reviewed. If it breaks, yell at me and I'll fix it.
 	</Description>
 	<ChangeLog>
+		[h3]Version 1.0.1:[/h3]
+		[list]
+		[*]Fixed embedded Radio and TV app viewports collapsing inside Bureaucracy's Modified PC Motherboard
+		[/list]
+
 		[h3]Version 1.0.0:[/h3]
 		[list]
 		[*]Initial release

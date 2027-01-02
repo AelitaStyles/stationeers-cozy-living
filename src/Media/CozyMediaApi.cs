@@ -9,6 +9,7 @@ using Stationeers.ModKit;
 using Stationeers.ScreenKit;
 using Stationeers.UiKit;
 using UnityEngine;
+using UnityEngine.UI;
 using Object = UnityEngine.Object;
 
 namespace CozyLiving;
@@ -146,8 +147,10 @@ public abstract class CozyEmbeddedMediaControllerBase : IDisposable {
 	}
 
 	private static GameObject CreateStretchHost(RectTransform parent, string name) {
-		GameObject go = UiPrimitives.CreateChild(parent, name, typeof(RectTransform));
-		UiPrimitives.StretchFull(go.GetComponent<RectTransform>());
+		GameObject go = ScreenLayoutBuilder.CreateVerticalView(parent, name, new RectOffset(0, 0, 0, 0), spacing: 0f);
+		LayoutElement le = go.AddComponent<LayoutElement>();
+		le.minWidth = 0f;
+		ScreenLayoutBuilder.SetFlexibleLayout(le, flexibleWidth: 1f, flexibleHeight: 1f);
 		return go;
 	}
 }
